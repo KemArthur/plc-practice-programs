@@ -14,8 +14,9 @@ I'm an electrical engineering technician moving into control systems software. T
 | 04 | [Staggered pump start](04-staggered-pump-start/) | On-delay timer (TON) to stagger two motor starts | Yes |
 | 05 | [Slosh filter](05-slosh-filter/) | On-delay timer (TON) as a filter, so a flickering float doesn't chatter the pump | Yes |
 | 06 | [Maintenance lockout](06-maintenance-lockout/) | Up counter (CTU) counting starts, with an alarm that blocks a new start until reset | Yes |
+| 07 | [Sequential compressor start](07-sequential-compressor-start/) | Two chained on-delay timers (TON) starting three compressors in turn; Stop or any overload drops the sequence | Yes |
 
-More to follow: chained timers and duty rotation.
+More to follow: duty rotation.
 
 ## Wiring convention
 
